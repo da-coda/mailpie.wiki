@@ -82,7 +82,7 @@ All MailPie flags begin with a single `-`. There are value flags and bool flags.
    <td>networkconfigs:smtp:port</td>
    <td>-smtpPort &lt;port&gt;</td>
    <td>Set the port the SMTP server should listen on</td>
-   <td></td>
+   <td>1025</td>
   </tr>
   <tr>
    <td>log_level</td>
