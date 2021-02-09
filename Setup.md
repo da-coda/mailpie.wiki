@@ -9,3 +9,6 @@ You can either download the Code and run `go build mailpie .` within the project
 
 ## Docker
 MailPie is also available on Dockerhub. 
+`docker pull dacoda96/mailpie:latest`
+OR
+`docker pull dacoda96/mailpie:v0.2`
