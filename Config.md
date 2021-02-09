@@ -6,6 +6,9 @@ You can configure some parts of MailPie yourself or just use the defaults. If yo
 ## Config file
 On the first start of MailPie, it will create a config file with the default values. By default, the config path is `~/.config/mailpie.yml`. You can change the config path by executing mailpie with `./mailpie -config /your/preferred/config/path`. Currently config files are all or nothing. If no file at this location exists, MailPie will create one. If there is an empty file with this name, MailPie will not override it.
 
+### Docker
+In the Docker image, the default config path is `/root/mailpie.yml`
+
 ## Flags
 Everything you can configure within the config file, you can also configure with flags. Flags always have a higher priority than the config file.
 
