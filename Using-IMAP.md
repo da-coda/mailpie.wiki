@@ -5,3 +5,9 @@ You can enter any username or password you want. Currently MailPie has no Auth s
 ![Settings in Thunderbird](https://raw.githubusercontent.com/da-coda/mailpie/main/readme/mail_settings.png)
 
 This is an example setup in Thunderbird.
+
+## Mobile Clients
+If you configured MailPie to listen either on the host IP address or 0.0.0.0, you are also able to connect with any mobile device within the same network to MailPie.
+![IMAP in BlueMail](https://raw.githubusercontent.com/da-coda/mailpie/main/readme/bluemail_imap.jpg)
+![SMTP in BlueMail](https://raw.githubusercontent.com/da-coda/mailpie/main/readme/bluemail_smtp.jpg)
+![INBOX in BlueMail](https://raw.githubusercontent.com/da-coda/mailpie/main/readme/bluemail_inbox.jpg)
